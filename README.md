@@ -15,7 +15,7 @@
 
 - I'm a student building my web development skills through practical projects.
 - I care about clear interfaces, accessible pages and content that's backed by sources.
-- Right now I'm learning backend fundamentals: serverless APIs, databases and authentication.
+- Right now I'm learning backend fundamentals and AI tooling: serverless APIs, storage, MCP servers and multi-agent workflows.
 
 ### Tech I use
 
@@ -24,13 +24,27 @@
   <img src="https://img.shields.io/badge/CSS3-0e1e25?style=flat-square&logo=css&logoColor=8ecae6" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-0e1e25?style=flat-square&logo=javascript&logoColor=8ecae6" alt="JavaScript">
   <img src="https://img.shields.io/badge/GitHub_Pages-0e1e25?style=flat-square&logo=githubpages&logoColor=8ecae6" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/Node.js-0e1e25?style=flat-square&logo=nodedotjs&logoColor=8ecae6" alt="Node.js">
+  <img src="https://img.shields.io/badge/Vercel-0e1e25?style=flat-square&logo=vercel&logoColor=8ecae6" alt="Vercel">
+  <img src="https://img.shields.io/badge/MCP-0e1e25?style=flat-square&logo=anthropic&logoColor=8ecae6" alt="Model Context Protocol">
 </p>
 
-<!-- Add badges for Node.js / Cloudflare Workers only once a public repo shows that work. -->
-
-### Featured project
+### Featured projects
 
 <table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/marwan19-saber/tri-brain">
+        <img src="https://raw.githubusercontent.com/marwan19-saber/tri-brain/main/docs/images/social-preview.png" alt="Tri-Brain: Claude leads a team of free AI models and Google's Antigravity agent">
+      </a>
+    </td>
+    <td width="50%">
+      <h4><a href="https://github.com/marwan19-saber/tri-brain">Tri-Brain</a></h4>
+      <p>A Claude plugin that gives Claude a team: free AI models for second opinions, Google's Antigravity agent as a second team, and a live board where Claude and Antigravity hand work back and forth. Tested, with an honest benchmark.</p>
+      <p><code>Node.js</code> <code>MCP</code> <code>Vercel</code> <code>Claude Code</code></p>
+      <p><a href="https://github.com/marwan19-saber/tri-brain"><b>View project →</b></a></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/marwan19-saber/qatra">
@@ -48,6 +62,7 @@
 
 ### Currently working on
 
+- Tri-Brain: harder benchmarks to find where a second AI opinion really helps
 - Writing proper documentation for every project
 - Learning to build and deploy full-stack apps
 
